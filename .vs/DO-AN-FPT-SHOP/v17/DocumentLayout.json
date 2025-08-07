@@ -1,0 +1,387 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DO AN FPT SHOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\views\\shared\\_masterlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\views\\shared\\_masterlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\views\\categories\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\views\\users\\profilecustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\controllers\\adminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|c:\\users\\acer\\source\\repos\\do-an-fpt-shop\\do-an-fpt-shop\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\models\\viewmodelcateitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\models\\dbfptshop.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\content\\productdetailjs.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{475A5079-D164-4B05-AF31-F7327A0FEA24}|DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP.csproj|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\do-an-fpt-shop\\content\\productdetailstyle2.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CartsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Carts\\Cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelProDeAlter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartStyle.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartJS.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_MasterLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_MasterLayout.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_MasterLayout.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_MasterLayout.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_MasterLayout.cshtml",
+              "ViewState": "AQIAAEQBAAAAAAAAAAAqwEwBAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T06:49:11.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\Login.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\Login.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T06:50:04.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T09:01:48.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAADoHAAAAAAAAAAAAAE0HAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T05:36:36.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Carts\\Cart.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Carts\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Carts\\Cart.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Carts\\Cart.cshtml",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAACgAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-14T07:15:39.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartsController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CartsController.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CartsController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CartsController.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CartsController.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAABAAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:15:39.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Categories\\Category.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Categories\\Category.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Categories\\Category.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Categories\\Category.cshtml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAADEAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-14T07:15:39.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_MasterLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_MasterLayout.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_MasterLayout.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_MasterLayout.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Shared\\_MasterLayout.cshtml",
+              "ViewState": "AQIAADwAAAAAAAAAAAAAADkAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-13T14:11:00.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T05:30:09.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProfileCustomer.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\ProfileCustomer.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\ProfileCustomer.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\ProfileCustomer.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\ProfileCustomer.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T05:36:25.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\Login.cshtml",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\Login.cshtml",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Views\\Users\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002242|",
+              "WhenOpened": "2023-11-12T06:21:33.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminsController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\AdminsController.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\AdminsController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\AdminsController.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\AdminsController.cs",
+              "ViewState": "AQIAAMwAAAAAAAAAAAAAABAAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:18:34.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ViewModelProDeAlter.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelProDeAlter.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelProDeAlter.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelProDeAlter.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelProDeAlter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:15:39.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartStyle.css",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartStyle.css",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartStyle.css",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartStyle.css",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartStyle.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-14T07:15:39.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CartJS.js",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartJS.js",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartJS.js",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartJS.js",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\CartJS.js",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAcwGYAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-03-14T07:15:39.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\ProductsController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAtwBcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:15:57.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAtwFIAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-13T13:55:19.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\CategoriesController.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAowDAAAABhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-13T13:02:40.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Controllers\\ProductsController.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAtwFEAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-12T02:00:39.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViewModelCateItem.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelCateItem.cs",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelCateItem.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelCateItem.cs",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\ViewModelCateItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-12T03:39:26.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DBFPTSHOP.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\DBFPTSHOP.edmx",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\DBFPTSHOP.edmx",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\DBFPTSHOP.edmx [Diagram1]",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Models\\DBFPTSHOP.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2023-11-13T14:01:43.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Web.config",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Web.config",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Web.config",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2023-11-12T06:30:23.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductDetailJS.js",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\ProductDetailJS.js",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\ProductDetailJS.js",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\ProductDetailJS.js",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\ProductDetailJS.js",
+              "ViewState": "AQIAADIAAAAAAAAAAAAAAEQAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2023-11-12T04:04:06.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProDuctDetailStyle2.css",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\ProDuctDetailStyle2.css",
+              "RelativeDocumentMoniker": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\ProDuctDetailStyle2.css",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\ProDuctDetailStyle2.css",
+              "RelativeToolTip": "..\\Users\\ACER\\source\\repos\\DO-AN-FPT-SHOP\\DO-AN-FPT-SHOP\\Content\\ProDuctDetailStyle2.css",
+              "ViewState": "AQIAAEECAAAAAAAAAADgv0ECAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2023-11-12T04:25:30.973Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
